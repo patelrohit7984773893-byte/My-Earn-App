@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">My Earn App</string>
+    <string name="title_activity_main">My Earn App</string>
+    <string name="package_name">com.htmltoapk.myearner</string>
+    <string name="custom_url_scheme">com.htmltoapk.myearner</string>
+</resources>
