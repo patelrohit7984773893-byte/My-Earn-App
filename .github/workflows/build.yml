@@ -1,3 +1,4 @@
+
 name: Android Build
 
 on:
@@ -22,6 +23,7 @@ jobs:
       - name: Install dependencies and build
         run: |
           npm install
+          npm install --no-save @capacitor/core @capacitor/android @capacitor/cli
           npm run build
 
       - name: Setup Java 17
@@ -29,9 +31,6 @@ jobs:
         with:
           distribution: 'temurin'
           java-version: '17'
-
-      - name: Install CLI
-        run: npm install -g @capacitor/cli
 
       - name: Sync Capacitor
         run: npx cap sync android
