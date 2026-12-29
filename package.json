@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "echo 'ok'"
   },
   "repository": {
     "type": "git",
@@ -19,3 +20,4 @@
   },
   "homepage": "https://github.com/patelrohit7984773893-byte/My-Earn-App#readme"
 }
+
